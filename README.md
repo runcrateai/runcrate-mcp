@@ -2,6 +2,8 @@
 
 # Runcrate MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-runcrateai-runcrate-mcp-87a0feca/badge.svg)](https://www.tensorblock.co/mcp/servers/github-runcrateai-runcrate-mcp-87a0feca)
+
 Give your AI agent GPUs. Runcrate is the AI cloud for developers and agents: connect it once, then ask in plain words. Your agent sees live GPU prices, launches a GPU on a ready image, runs your command as a job whose machine stops (and stops billing) when the command exits, schedules runs, moves files, and checks your spend.
 
 - Server: `https://mcp.runcrate.ai/mcp` (streamable HTTP)
